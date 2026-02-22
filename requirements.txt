@@ -1,0 +1,8 @@
+scikit-learn
+sentence-transformers
+matplotlib
+seaborn
+numpy
+pandas
+openai
+jupyter

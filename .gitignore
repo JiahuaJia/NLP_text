@@ -1,0 +1,16 @@
+# Environment variables (API keys - NEVER commit)
+.env
+
+# macOS system files
+.DS_Store
+
+# R history
+.Rhistory
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
